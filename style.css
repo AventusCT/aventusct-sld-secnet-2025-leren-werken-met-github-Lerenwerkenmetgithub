@@ -29,4 +29,24 @@ th, td {
     text-align: left;
 }
 
-/* Student B zal hier extra stijlen toevoegen voor de ongeordende lijst */
+nav ul {
+    display: flex;
+    list-style-type: none;
+    background-color: #333;
+    padding: 15px;
+    margin: 0;
+}
+
+nav li {
+    margin: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff9900;
+}
